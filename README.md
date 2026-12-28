@@ -26,6 +26,10 @@
 
 You work the till from midnight to six. A full night takes about eleven minutes. It feels longer.
 
+<p align="center">
+  <img src="docs/cameras.svg" width="100%" alt="The security monitor flips through three cameras. On the forecourt something tall stands between the trees. At the back it looks round the door. In the shop it is standing right behind you.">
+</p>
+
 - **Serve people.** Pick up the scanner, scan the item, take the cash.
 - **Fill their cars.** Yes, that means going outside.
 - **Watch the cameras.** Three of them, all grainy, all pointed at something you would rather not see.
@@ -89,7 +93,4 @@ Made by **AlbertinoTheCoder**. The station is [PSX Gas Station](https://gravyass
 
 Sounds under CC BY, all edited, are by Erdie, soundbytez, t000lish, bettsashl, magnus589, Trymyname1, qubodup, Artninja and nebyoolae. Titles, links, licences and everybody else are in the [full credits](docs/CREDITS.md).
 
-<p align="center">
-  <img src="docs/cameras.svg" width="100%" alt="The security monitor flips through three cameras. On the forecourt something tall stands between the trees. At the back it looks round the door. In the shop it is standing right behind you.">
-</p>
 <p align="center"><sub>Thank you. Come again.</sub></p>
