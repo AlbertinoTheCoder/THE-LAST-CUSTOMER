@@ -23,7 +23,7 @@ Every one of these was edited for the game.
 | Title | Author | Licence | What was changed |
 | --- | --- | --- | --- |
 | [camel.flac](https://freesound.org/s/57181/) | Erdie | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | Slowed, layered with other screams, saturated, trimmed |
-| [jaguar.wav](https://freesound.org/s/97381/) | soundbytez | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | Layered into a scream, filtered, trimmed |
+| [jaguar.wav](https://web.archive.org/web/20250911040429/https://freesound.org/people/soundbytez/sounds/97381/) | soundbytez | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | Layered into a scream, filtered, trimmed |
 | [creature3.MP3](https://freesound.org/s/126732/) | t000lish | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | Excerpt, slowed, trimmed |
 | [whatare.aiff](https://freesound.org/s/131265/) | bettsashl | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | High-pass filter, trimmed |
 | [didyou.aiff](https://freesound.org/s/131267/) | bettsashl | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | High-pass filter, trimmed |
