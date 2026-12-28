@@ -7,6 +7,8 @@
   A first-person, PS1-style horror game about one night shift at Hollow Creek Fuel &amp; Mart.
 </p>
 
+<h3 align="center"><a href="https://albertinothecoder.github.io/THE-LAST-CUSTOMER/#trailer">Watch The Trailer</a></h3>
+
 <h3 align="center"><a href="https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/releases/latest">Download for Windows</a></h3>
 
 <p align="center">Version 2.1, in development</p>

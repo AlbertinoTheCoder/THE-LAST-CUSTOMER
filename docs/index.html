@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Customer</title>
+<meta name="description" content="A first-person, PS1-style horror game about one night shift at a gas station. Watch the trailer and download it free for Windows.">
+<meta name="theme-color" content="#0a0e11">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Last Customer">
+<meta property="og:description" content="Scan the snacks. Take the money. Do not worry about the last man in line.">
+<meta property="og:url" content="https://albertinothecoder.github.io/THE-LAST-CUSTOMER/">
+<meta property="og:image" content="https://albertinothecoder.github.io/THE-LAST-CUSTOMER/site/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/icon.png">
+<link rel="preload" href="site/fonts/ArchivoBlack-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <img class="hero-picture" src="site/station.jpg" alt="" width="1920" height="1080" fetchpriority="high">
+  <div class="wrap">
+    <h1>The Last<br>Customer</h1>
+    <p class="lead">One night shift at Hollow Creek Fuel &amp; Mart. Midnight to six. Somebody has to work it.</p>
+    <p class="actions">
+      <a class="button" href="#trailer">Watch the trailer</a>
+      <a class="button quiet" href="https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/releases/latest">Download for Windows</a>
+    </p>
+  </div>
+</header>
+
+<main>
+  <section id="trailer" class="wrap" aria-label="Trailer">
+    <div class="screen">
+      <video id="video" src="site/trailer.mp4" poster="site/poster.jpg" width="1920" height="1080" controls playsinline preload="metadata"></video>
+      <button id="play" type="button" hidden><span>Play the trailer</span><small>1 min 12 s, sound on</small></button>
+    </div>
+    <p class="note">Contains sudden loud sounds and flickering light. Filmed inside the game, with some shots staged and lit for the camera.</p>
+  </section>
+
+  <section class="wrap job">
+    <div>
+      <h2>It is a normal job</h2>
+      <p>You are alone behind the till of a gas station in the fog. People come in for cereal. You scan it, take the cash, and go outside to fill their cars. When the fridge stops, you start it again. When the lights go out, the breaker is at the far end of a dark room.</p>
+      <p>There are three security cameras. Now and then you should look at them.</p>
+      <p>And there is a card by the till. Somebody on day shift took the time to write down the rules. After midnight, you will want the second card too.</p>
+    </div>
+    <img class="card" src="site/rules.png" width="176" height="232" alt="Hollow Creek night shift rules. 1: The bell rings for every customer. 2: Every customer shows on camera 1. If they don't, no sale. 3: No sale: switch off the sign and face the window until they go. 4: Tired, hurt or strange is not a reason. 5: If a machine stops, start it again.">
+  </section>
+
+  <section class="wrap">
+    <h2>Some of them are not customers</h2>
+    <p class="narrow">Each one has its own rule, and what saves you from one will not save you from the next. They do not come in the same order two nights running. Send away an honest customer and you get a write-up. Three write-ups and you are fired.</p>
+    <div class="stills">
+      <figure><img src="site/window.jpg" width="1280" height="720" loading="lazy" alt="A man with round eyes and a very wide, toothy grin stands outside the shop window in red light, one hand raised."><figcaption>He only wants to say hello.</figcaption></figure>
+      <figure><img src="site/aisle.jpg" width="1280" height="720" loading="lazy" alt="A flashlight finds a pale, thin creature on all fours between the shelves."><figcaption>Aisle two needs a mop.</figcaption></figure>
+      <figure><img src="site/counter.jpg" width="1280" height="720" loading="lazy" alt="A pale customer at the counter, his head raised far too high on a stretched neck."><figcaption>A regular. Mostly.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="wrap made">
+    <img src="site/sign.jpg" width="1280" height="720" loading="lazy" alt="The neon OPEN sign in the shop window. The last letter is dead.">
+    <div>
+      <h2>Behind the counter</h2>
+      <p>The Last Customer is made by AlbertinoTheCoder in Unity, in the chunky, grainy look of the first PlayStation. A full night takes about eleven minutes.</p>
+      <p>The sounds are cut from real recordings, including a freezer, some very large relays, a cat fight and somebody cracking their knuckles.</p>
+      <p>The song in the trailer is a waltz from 1922. It is called "Three O'Clock in the Morning", which seemed right.</p>
+    </div>
+  </section>
+
+  <section class="wrap get">
+    <h2>The shift is open</h2>
+    <p class="narrow">Free for Windows. Version 2.1, about 77 MB, still in development. Extract the whole zip, then run <b>The Last Customer.exe</b>. The game is not signed, so Windows may warn you about an unknown publisher.</p>
+    <p class="narrow">It has jump scares, sudden loud sounds, flickering light, darkness, and bodies that bend the wrong way. In Settings, scares have their own volume and flashing can be reduced, but not removed.</p>
+    <p class="actions"><a class="button" href="https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/releases/latest">Download for Windows</a></p>
+  </section>
+
+  <div class="till" id="till" role="img" aria-label="The empty counter late at night. If you wait, somebody is standing there.">
+    <img src="site/till-empty.jpg" width="1600" height="900" loading="lazy" alt="">
+    <img class="him" src="site/till.jpg" width="1600" height="900" loading="lazy" alt="">
+    <p>Thank you. Come again.</p>
+  </div>
+</main>
+
+<footer class="wrap">
+  <p><a href="https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER">GitHub</a> <a href="https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/issues">Report a problem</a> <a href="https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/blob/main/docs/CREDITS.md">Full game credits</a></p>
+  <details>
+    <summary>Trailer and page credits</summary>
+    <p>Sound, all edited: <a href="https://freesound.org/s/57181/">camel.flac</a> by Erdie, <a href="https://freesound.org/s/97381/">jaguar.wav</a> by soundbytez and <a href="https://freesound.org/s/409187/">Dog paws.wav</a> by Trymyname1 (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>). <a href="https://freesound.org/s/878575/">creature_or_zombie_footstep_03_11032026</a> by Artninja and <a href="https://freesound.org/s/209608/">Gas Station Pump Filling</a> by nebyoolae (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
+    <p>Music: <a href="https://www.loc.gov/item/jukebox-668911/">"Three O'Clock in the Morning"</a> (Julián Robledo), Prince's Dance Orchestra, 1922, public domain, from the Library of Congress National Jukebox. Orchestra hits from <a href="https://github.com/sgossner/VSCO-2-CE">VSCO 2 Community Edition</a> (CC0).</p>
+    <p>The station is <a href="https://gravyassets.itch.io/psx-gas-station">PSX Gas Station</a> by gravyassets. Customers by Quaternius, cars by Kenney. Typefaces: Archivo Black and Departure Mono, SIL Open Font License.</p>
+  </details>
+</footer>
+
+<script>
+const video = document.getElementById('video'), play = document.getElementById('play'), till = document.getElementById('till');
+
+// Own play button on the poster. The browser's controls come back as soon as it plays.
+video.controls = false;
+play.hidden = false;
+const started = () => { play.hidden = true; video.controls = true; };
+play.addEventListener('click', () => { started(); video.focus(); video.play().catch(() => {}); });
+video.addEventListener('play', started, { once: true });
+
+// Look at the empty counter for a moment and it is not empty any more.
+let wait;
+new IntersectionObserver(([seen], watcher) => {
+  clearTimeout(wait);
+  if (seen.isIntersecting) wait = setTimeout(() => { till.classList.add('served'); watcher.disconnect(); }, 2600);
+}, { threshold: .6 }).observe(till);
+</script>
+</body>
+</html>
