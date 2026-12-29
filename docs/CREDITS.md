@@ -7,7 +7,7 @@ The Last Customer is made by **AlbertinoTheCoder**, with a lot of help from peop
 | Work | Author | Licence | In the game |
 | --- | --- | --- | --- |
 | [PSX Gas Station](https://gravyassets.itch.io/psx-gas-station) | gravyassets | The author's own licence. The files may not be shared, so please get them from the author's page | Hollow Creek Fuel & Mart itself |
-| [Ultimate Animated Character Pack](https://quaternius.com/packs/ultimatedanimatedcharacter) | Quaternius | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | The customers. The crawler, the smiler and the regular whose body goes wrong are also made from this pack |
+| [Ultimate Animated Character Pack](https://quaternius.com/packs/ultimatedanimatedcharacter) | Quaternius | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | The customers. The other visitors, except the tall one, are also made from this pack |
 | [Car Kit](https://www.kenney.nl) | Kenney | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | The cars |
 | [Smoke particle assets](https://opengameart.org/content/smoke-particle-assets) | Kenney | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Road dust |
 | [MakeHuman base mesh](https://github.com/makehumancommunity/makehuman) | The MakeHuman community | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Body, face and hands of the tall one, reshaped |
@@ -49,6 +49,7 @@ These authors ask for nothing, so here they are anyway. All [CC0 1.0](https://cr
 | adegenerate | [27 Knuckles cracking.wav](https://freesound.org/s/71221/) |
 | aldenroth2 | [Cup set Down](https://freesound.org/s/272022/) |
 | alegemaate | [Rattling door](https://freesound.org/s/364682/) |
+| Alexbuk | [METAL SFX & FOLEY, Metal slide, clunk and clink (door bolt)](https://freesound.org/s/391794/) |
 | AlucardsBride | [Mockingbird.mp3](https://freesound.org/s/179928/) |
 | animationIsaac | [box crash.mp3](https://freesound.org/s/149899/) |
 | artemditkovsky | [Apartment entrance door closing](https://freesound.org/s/860288/) |
@@ -65,9 +66,11 @@ These authors ask for nothing, so here they are anyway. All [CC0 1.0](https://cr
 | Corsica\_S (recording), Iwan Gabovitch (edit) | [42 Snow and Gravel Footsteps](https://opengameart.org/content/42-snow-and-gravel-footsteps) |
 | crockerg | [Gas station pump and nozzle sounds](https://freesound.org/s/396492/) |
 | DavidJohnson2019 | [Monster Scream](https://freesound.org/s/794212/) |
+| deleted\_user\_958643 | [Knocking on metal door](https://freesound.org/s/254981/) |
 | Department64 | [tree\_creak\_06.wav](https://freesound.org/s/95264/) |
 | Dinsfire | [Male voice screaming loudly](https://freesound.org/s/169628/) |
 | Dlenti1 | [366-knuckles.mp3](https://freesound.org/s/134842/) |
+| dwswords | [Phone Handset Slam](https://freesound.org/s/832762/) |
 | eddies2000 | [es-stamp.wav](https://freesound.org/s/448474/) |
 | Engineer\_815 | [Starter\_75hp.wav](https://freesound.org/s/524908/) |
 | EpicWizard | [Cottage Door Handles - Assorted Opening, Rattling and Closing](https://freesound.org/s/345312/) |
@@ -79,6 +82,7 @@ These authors ask for nothing, so here they are anyway. All [CC0 1.0](https://cr
 | Grubzyy | [D\_Man\_Remember.wav](https://freesound.org/s/422718/) |
 | higginsdj | [crow\_magpie\_ambience\_1.wav](https://freesound.org/s/94924/) |
 | hintringer | [walking fast on stones](https://freesound.org/s/249922/) |
+| hyderpotter | [dial\_tone.wav](https://freesound.org/s/80355/) |
 | I.fekry | [traditional stamp.wav](https://freesound.org/s/470710/) |
 | iccleste | [It\_s\_You.wav](https://freesound.org/s/260983/) |
 | IENBA | [Footsteps On Gravel](https://freesound.org/s/818562/) |
@@ -86,6 +90,7 @@ These authors ask for nothing, so here they are anyway. All [CC0 1.0](https://cr
 | Iwan Gabovitch (qubodup), combining CC0 sounds by E-Audio and jmdh | [Door Knock](https://freesound.org/s/442878/) |
 | j1987 | [door\_close.wav](https://freesound.org/s/335754/) |
 | jaegrover | [Household, Lamp - Reading Lamp Opposable Neck Bending, Torsion, Creaking - Longer Takes with More Clicking 02.wav](https://freesound.org/s/262875/) |
+| jcdecha | [Locked\_Door\_Handle\_Rattle\_multiple](https://freesound.org/s/235473/) |
 | jessepash | [Switch.Big.Power.wav](https://freesound.org/s/139970/) |
 | JoeNovice | [CardboardBoxes\_03.wav](https://freesound.org/s/215473/) |
 | Joseph Sardin | [Calculator-printer #1](https://bigsoundbank.com/calculator-printer-1-s3553.html)<br>[Calculator-printer #4](https://bigsoundbank.com/calculator-printer-4-s3556.html)<br>[Calculator-printer #5](https://bigsoundbank.com/calculator-printer-5-s3557.html)<br>[Calculator-printer #6](https://bigsoundbank.com/calculator-printer-6-s3558.html)<br>[Car door #3](https://bigsoundbank.com/car-door-3-s1524.html)<br>[Car Door #4](https://bigsoundbank.com/car-door-4-s1526.html)<br>[Doorbell #2](https://bigsoundbank.com/doorbell-2-s0160.html)<br>[Old calculator, + key #3](https://bigsoundbank.com/old-calculator-key-3-s3277.html)<br>[Old calculator, key #2](https://bigsoundbank.com/old-calculator-key-2-s3282.html)<br>[Old calculator, number key #1](https://bigsoundbank.com/old-calculator-number-key-1-s3270.html)<br>[Old calculator, number key #2](https://bigsoundbank.com/old-calculator-number-key-2-s3271.html)<br>[Old calculator, number key #3](https://bigsoundbank.com/old-calculator-number-key-3-s3272.html)<br>[Old calculator, number key #4](https://bigsoundbank.com/old-calculator-number-key-4-s3273.html)<br>[Old calculator, number key #5](https://bigsoundbank.com/old-calculator-number-key-5-s3274.html)<br>[Old calculator, ticket #2](https://bigsoundbank.com/old-calculator-ticket-2-s3286.html)<br>[Old calculator, ticket #3](https://bigsoundbank.com/old-calculator-ticket-3-s3287.html)<br>[Squeaks of trailer handbrake](https://bigsoundbank.com/squeaks-of-trailer-handbrake-s1231.html) |
@@ -98,12 +103,16 @@ These authors ask for nothing, so here they are anyway. All [CC0 1.0](https://cr
 | kyles | [door metal institutional open close handle latch hard hall echo.flac](https://freesound.org/s/635506/)<br>[fridge refrigerator compressor on off nice soft smooth.flac](https://freesound.org/s/637571/)<br>[metal crank groan.flac](https://freesound.org/s/453333/)<br>[switch big breaker metal click on, off.flac](https://freesound.org/s/451933/) |
 | LampEight | [Glass Bottles rattle and chink](https://freesound.org/s/259671/) |
 | leonelmail | [Spring Loaded Metal Door Creak Open Close 02](https://freesound.org/s/429130/) |
+| loganzsound | [Light Metal Deadbolt Lock Unlock](https://freesound.org/s/873133/) |
 | lolamadeus | [Old Till Printer Feeding Receipt Paper.wav](https://freesound.org/s/217181/) |
 | looneybits | [Car\_door\_SFX](https://opengameart.org/content/cardoorsfx) |
+| LordForklift | [Bolt Lock 6](https://freesound.org/s/448415/) |
 | mariateresa\_garcia | [woman-screaming.wav](https://freesound.org/s/219693/) |
 | mikemovies | [Old air conditioning unit](https://freesound.org/s/273620/) |
 | modusmogulus | [Cash Register (imitation with toaster and bells)](https://freesound.org/s/794903/) |
+| mycompasstv | [Old Rotary Phone Ringing - Western Electric Bell 500 phone](https://freesound.org/s/456433/) |
 | NHumphrey | [Freezer hum.wav](https://freesound.org/s/200978/) |
+| Nox\_Sound | [Foley\_Phone\_Old\_PickUp\_HangUp\_Mono](https://freesound.org/s/559475/) |
 | OBXJohn | [Gym Lights Powering Up](https://freesound.org/s/262510/) |
 | otherthings | [Exhale\_10115a.wav](https://freesound.org/s/65619/)<br>[Inhale\_10115a.wav](https://freesound.org/s/65620/) |
 | parret | [Night Ambience](https://freesound.org/s/481883/) |
@@ -123,6 +132,7 @@ These authors ask for nothing, so here they are anyway. All [CC0 1.0](https://cr
 | Samusasi | [Respiracion\_Fuerte\_s.wav](https://freesound.org/s/364483/) |
 | Sclolex | [foley\_hardKnocking.wav](https://freesound.org/s/210536/)<br>[foley\_knocking.wav](https://freesound.org/s/210535/) |
 | Security-Drone | [Ominous Bang](https://freesound.org/s/478993/) |
+| shelbyshark | [Rattling Locked Door](https://freesound.org/s/513392/) |
 | smokenweewALT | [door\_rattle\_04.mp3](https://freesound.org/s/370732/) |
 | SoundsForHim | [Hello #4.MP3](https://freesound.org/s/399638/) |
 | SoundsofTheMachine | [Brass\_Switches\_and\_Levers\_Steampunk/Dieslpunk](https://freesound.org/s/797930/) |

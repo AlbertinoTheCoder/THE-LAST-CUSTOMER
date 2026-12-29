@@ -11,16 +11,29 @@
 
 <h3 align="center"><a href="https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/releases/latest">Download for Windows</a></h3>
 
-<p align="center">Version 2.1, in development</p>
+<p align="center">Version 2.2, in development</p>
 
 ## Clock in
 
-1. Open the [latest release](https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/releases/latest) and download `The-Last-Customer-2.1-Windows.zip` (about 77 MB).
+1. Open the [latest release](https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/releases/latest) and download `The-Last-Customer-2.2-Windows.zip` (about 89 MB).
 2. Extract **all** of it. The game needs the files around it, even the boring ones.
-3. Open the folder `The Last Customer 2.1` and run `The Last Customer.exe`.
+3. Open the folder `The Last Customer 2.2` and run `The Last Customer.exe`.
 
 > [!NOTE]
 > The game is not signed, so Windows SmartScreen may warn you that it does not know the publisher. That is expected here. Only run a copy you got from this page, and leave your protection switched on.
+
+## Update the game
+
+The game does not update itself. When a new version is out:
+
+1. Close the game.
+2. Download the newest zip from the [latest release](https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/releases/latest). The version number is in the file name.
+3. Extract **all** of it into a new folder. Do not copy it over the old one.
+4. Run `The Last Customer.exe` from the new folder. If it works, you can delete the old folder.
+
+Your settings and finished nights are not kept in the game folder, so they carry over by themselves. A half-finished shift normally does too. If a new version cannot read it, you start that shift again.
+
+To hear about new versions, open **Watch** at the top of this page, then **Custom**, and tick **Releases**. You need a GitHub account for that.
 
 ## The job
 
@@ -73,7 +86,7 @@ Each thing that visits has its own rule. What saves you from one will not save y
 | <kbd>Esc</kbd> | Pause |
 | <kbd>F11</kbd> | Full screen on or off |
 
-Arrows show you the first sale and the first refill. If you leave in the middle of a shift, you can go on with it later. It will wait for you.
+Arrows show you the rules cards, the breaker, the first sale and the first refill. If you leave in the middle of a shift, you can go on with it later. It will wait for you.
 
 ## Before you play
 
