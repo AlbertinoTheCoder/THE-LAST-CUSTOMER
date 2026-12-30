@@ -12,13 +12,13 @@
 
 <h3 align="center"><a href="https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/releases/latest">Download for Windows</a></h3>
 
-<p align="center">Version 2.3, in development</p>
+<p align="center">Version 2.4, in development</p>
 
 ## Clock in
 
-1. Open the [latest release](https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/releases/latest) and download `The-Last-Customer-2.3-Windows.zip` (about 89 MB).
+1. Open the [latest release](https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/releases/latest) and download `The-Last-Customer-2.4-Windows.zip` (about 89 MB).
 2. Extract **all** of it. The game needs the files around it, even the boring ones.
-3. Open the folder `The Last Customer 2.3` and run `The Last Customer.exe`.
+3. Open the folder `The Last Customer 2.4` and run `The Last Customer.exe`.
 
 > [!NOTE]
 > The game is not signed, so Windows SmartScreen may warn you that it does not know the publisher. That is expected here. Only run a copy you got from this page, and leave your protection switched on.
@@ -79,8 +79,10 @@ If Windows asks about the firewall, allow **private networks**. Otherwise you ma
 
 It is one shift for everybody: the same clock, the same write-ups, the same mistakes. Friends can join late or leave early, but if the host leaves, the shift is over. A shift together is not saved.
 
+Keep an eye on whoever goes out to the pump. Then keep an eye on whoever comes back.
+
 > [!NOTE]
-> Co-op is new. It has been tested with three copies on one PC, but not yet on separate PCs. If you cannot connect, [open an issue](https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/issues).
+> Co-op is still new. If you cannot connect, or something looks different on your friend's screen, [open an issue](https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/issues).
 
 ## What can go wrong
 
@@ -105,6 +107,7 @@ Each thing that visits has its own rule. What saves you from one will not save y
 | Left mouse button | Scan. At the car, start or pause the pump |
 | <kbd>F</kbd> | Flashlight |
 | <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> or <kbd>←</kbd> <kbd>→</kbd> | Change camera. <kbd>E</kbd> or <kbd>Esc</kbd> to stop watching |
+| <kbd>Alt</kbd> or <kbd>V</kbd> | Free the mouse, and take it back |
 | <kbd>Esc</kbd> | Pause |
 | <kbd>F11</kbd> | Full screen on or off |
 
