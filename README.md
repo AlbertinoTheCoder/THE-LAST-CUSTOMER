@@ -4,20 +4,21 @@
 
 <p align="center">
   <b>Scan the snacks. Take the money. Do not worry about the last man in line.</b><br>
-  A first-person, PS1-style horror game about one night shift at Hollow Creek Fuel &amp; Mart.
+  A first-person, PS1-style horror game about one night shift at Hollow Creek Fuel &amp; Mart.<br>
+  Work it alone, or with up to two friends on the same network.
 </p>
 
 <h3 align="center"><a href="https://albertinothecoder.github.io/THE-LAST-CUSTOMER/#trailer">Watch The Trailer</a></h3>
 
 <h3 align="center"><a href="https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/releases/latest">Download for Windows</a></h3>
 
-<p align="center">Version 2.2, in development</p>
+<p align="center">Version 2.3, in development</p>
 
 ## Clock in
 
-1. Open the [latest release](https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/releases/latest) and download `The-Last-Customer-2.2-Windows.zip` (about 89 MB).
+1. Open the [latest release](https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/releases/latest) and download `The-Last-Customer-2.3-Windows.zip` (about 89 MB).
 2. Extract **all** of it. The game needs the files around it, even the boring ones.
-3. Open the folder `The Last Customer 2.2` and run `The Last Customer.exe`.
+3. Open the folder `The Last Customer 2.3` and run `The Last Customer.exe`.
 
 > [!NOTE]
 > The game is not signed, so Windows SmartScreen may warn you that it does not know the publisher. That is expected here. Only run a copy you got from this page, and leave your protection switched on.
@@ -60,6 +61,27 @@ You work the till from midnight to six. A full night takes about eleven minutes.
   </tr>
 </table>
 
+## Work together
+
+Two or three people can share a shift, each on their own Windows PC. All PCs must be on the same network and have the **same version** of the game. There is no online play.
+
+**One of you hosts:**
+
+1. On the title screen, pick **Work together**, type your name and pick **Open the shop**.
+2. Wait until the others are listed, then pick **Start the shift**.
+
+**The others join:**
+
+1. Pick **Work together**, type your name and pick **Find a shop**.
+2. Click the shop in the list. If the list stays empty, pick **Type an address** and enter the address from the host's screen.
+
+If Windows asks about the firewall, allow **private networks**. Otherwise you may not find each other.
+
+It is one shift for everybody: the same clock, the same write-ups, the same mistakes. Friends can join late or leave early, but if the host leaves, the shift is over. A shift together is not saved.
+
+> [!NOTE]
+> Co-op is new. It has been tested with three copies on one PC, but not yet on separate PCs. If you cannot connect, [open an issue](https://github.com/AlbertinoTheCoder/THE-LAST-CUSTOMER/issues).
+
 ## What can go wrong
 
 Most customers want cereal. Some are tired, hurt or a little strange, and they still get served. A few are not customers.
@@ -86,7 +108,7 @@ Each thing that visits has its own rule. What saves you from one will not save y
 | <kbd>Esc</kbd> | Pause |
 | <kbd>F11</kbd> | Full screen on or off |
 
-Arrows show you the rules cards, the breaker, the first sale and the first refill. If you leave in the middle of a shift, you can go on with it later. It will wait for you.
+Arrows show you the rules cards, the breaker, the first sale and the first refill. If you work alone and leave in the middle of a shift, you can go on with it later. It will wait for you.
 
 ## Before you play
 
